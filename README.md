@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/horizon-querybuilder-horizontal-negatif.svg">
+    <img src="docs/logo/horizon-querybuilder-horizontal-couleur.svg" alt="Horizon QueryBuilder" width="420">
+  </picture>
+</p>
+
 # Horizon QueryBuilder
 
 Un QueryBuilder fluide et moderne pour WordPress, développé par l'Agence Adeliom.
