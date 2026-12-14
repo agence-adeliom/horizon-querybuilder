@@ -410,3 +410,7 @@ $response = (new QueryBuilder())
 ## Licence
 
 MIT - Agence Adeliom
+
+## Tests
+
+GitHub Actions runs quick checks on every pull request (`.github/workflows/tests.yml`): PHP syntax and the tests of `tests/` on PHP 8.2 to 8.4 (each file runs alone, without WordPress: `php tests/DateQueryTest.php`), `composer validate` and Prettier on the changed PHP files.
